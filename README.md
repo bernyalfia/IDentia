@@ -3,7 +3,7 @@
 ```text
 ┌──────────────────────────────────────┐
 │ IDENTIA STUDENT PROJECT              │
-│ ┌────────┐ Name  : IDentia          │
+│ ┌────────┐ Name : IDentia          │
 │ │  ◕‿◕   │ Course: Web Design       │
 │ │  /||\  │ Skills: HTML CSS JS      │
 │ └────────┘ Status: In progress      │
@@ -33,18 +33,6 @@ Don't fill in a form. **Watch your identity being made.** Each answer lands on a
 - Reduce manual ID card design work.
 - Provide a simple, easy-to-use interface.
 
-## Try it
-1. Open the project folder in VS Code.
-2. Open `index.html` in a browser (internet needed for libraries and fonts).
-3. Select **Create my ID** and follow the steps:
-   - **Enter details:** name, course, and student ID.
-   - **Upload a photo:** zoom and position it inside the frame.
-   - **Choose a design:** pick one of six styles.
-   - **Preview & export:** check the 3D card, then download or print.
-
-## Under the hood
-- **Core:** HTML, CSS, vanilla JavaScript
-- **Libraries:** `html2canvas`, `qrcodejs`, `JSZip`
 
 ## Build log
 - [ ] Studio and live card
@@ -85,4 +73,4 @@ Photos stay on your device. Saved cards live in this browser, so delete them on 
 
 ## Made by
 **Syed Shaguftah Mahnoor** and **Bernice Alia Rodrigues**  
-*We built IDentia so every student can see their name, face and story come together in one card they are proud to carry.*
+*We built IDentia so every student can see their name, face, and story come together in one card they are proud to carry.*
