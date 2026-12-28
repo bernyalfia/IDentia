@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDentia</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f3f5;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #af4c7c;
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 35px;
+        }
+        header p {
+            color: white;
+        }
+        .container {
+            margin: 40px auto;
+            padding: 25px;
+            max-width: 650px;
+            background-color: white;
+            border-radius: 10px;
+        }
+        p {
+            font-size: 16px;
+            color: #444;
+        }
+        form h2 {
+            color: #af4c7c;
+            margin-top: 25px;
+        }
+        input, select {
+            width: 85%;
+            padding: 11px;
+            margin: 7px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+        button {
+            background-color: #af4c7c;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background-color: #913c65;
+        }
+        .card {
+            width: 300px;
+            margin: 25px auto;
+            padding: 18px;
+            background-color: #fff0f5;
+            border: 1px solid #d9a5bb;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .card h3 {
+            color: #af4c7c;
+            margin-top: 5px;
+        }
+        .card img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid #af4c7c;
+        }
+        .card p {
+            font-size: 14px;
+            margin: 8px;
+        }
+        #successMessage {
+            display: none;
+            color: rgb(0, 15, 128);
+            margin-top: 20px;
+        }
+        footer {
+            margin-top: 30px;
+            padding: 15px;
+            color: #777;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>IDentia</h1>
+        <p>Every student has a story. This is where it gets a card.</p>
+    </header>
+    <div class="container">
+        <h2>Welcome to IDentia!</h2>
+        <p>
+            Create your own student ID card in just a few simple steps.
+            Enter your details, upload a photo and see your card preview.
+        </p>
+        <form id="studentForm">
+            <h2>Student Details</h2>
+            <label>Full Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your full name" required>
+            <label>USN / Student ID</label>
+            <input type="text" id="studentUSN"
+                   placeholder="Enter your USN" required>
+            <label>College Name</label>
+            <input type="text" id="collegeName"
+                   placeholder="Enter your college name" required>
+            <label>Course</label>
+            <select id="course" required>
+                <option value="">Select your course</option>
+                <option value="B.Tech CSE">B.Tech CSE</option>
+                <option value="B.Tech CSE - AI">B.Tech CSE - AI</option>
+                <option value="BCA">BCA</option>
+                <option value="BBA">BBA</option>
+                <option value="Other">Other</option>
+            </select>
+            <label>Year of Study</label>
+            <select id="year" required>
+                <option value="">Select year</option>
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+            </select>
+            <label>Upload Your Photo</label>
+            <input type="file" id="userPhoto" accept="image/png, image/jpeg" required>
+            <br><br>
+            <button type="submit">Create My ID Card</button>
+        </form>
+        <div id="cardSection" style="display:none;">
+            <h2>Your Student ID Card</h2>
+            <div class="card" id="studentCard">
+                <h3>IDentia</h3>
+                <img id="cardPhoto"
+                     src=""
+                     alt="Student Photo">
+                <h3 id="cardName">Student Name</h3>
+                <p><b>USN:</b> <span id="cardUSN"></span></p>
+                <p><b>College:</b> <span id="cardCollege"></span></p>
+                <p><b>Course:</b> <span id="cardCourse"></span></p>
+                <p><b>Year:</b> <span id="cardYear"></span></p>
+                <p>🌸</p>
+            </div>
+            <button onclick="window.print()">Print ID Card</button>
+        </div>
+        <div id="successMessage">
+            <h3>Your ID card has been created!</h3>
+            <p>You can now view and print your card.</p>
+        </div>
+    </div>
+    <footer>
+        IDentia | Student ID Card Generator
+        <br>
+        A Student Project
+    </footer>
+    <script>
+        document.getElementById("studentForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+            let name = document.getElementById("studentName").value;
+            let usn = document.getElementById("studentUSN").value;
+            let college = document.getElementById("collegeName").value;
+            let course = document.getElementById("course").value;
+            let year = document.getElementById("year").value;
+            let photo = document.getElementById("userPhoto").files[0];
+            if (!photo) {
+                alert("Please upload your photo.");
+                return;
+            }
+            if (photo.size > 2 * 1024 * 1024) {
+                alert("Please upload an image smaller than 2 MB.");
+                return;
+            }
+            document.getElementById("cardName").innerText = name;
+            document.getElementById("cardUSN").innerText = usn;
+            document.getElementById("cardCollege").innerText = college;
+            document.getElementById("cardCourse").innerText = course;
+            document.getElementById("cardYear").innerText = year;
+            let imageURL = URL.createObjectURL(photo);
+            document.getElementById("cardPhoto").src = imageURL;
+            document.getElementById("cardSection").style.display = "block";
+            document.getElementById("successMessage").style.display = "block";
+        });
+    </script>
+</body>
+</html>
