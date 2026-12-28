@@ -14,32 +14,13 @@
 ## The problem
 An ID card is often the first thing a college gives you, yet making one by hand is repetitive and easy to get wrong.
 
-## The idea
-Don't fill in a form. **Watch your identity being made.** Each answer lands on a live card, and the finished one slides out of an on-screen printer.
-
-**A card's journey:** `Hello` → `Your course` → `Your photo` → `Your style` → `Printed`
 
 ## What makes it different
-
-| Ordinary generator | IDentia is designed to |
-|---|---|
-| Long form | Ask one small group of questions at a time |
-| Flat preview | Tilt, flip and swing on a lanyard |
-| One template | Offer six designs |
-| One card at a time | Also build a whole class from a CSV |
 
 ## Objectives
 - Generate digital student ID cards.
 - Reduce manual ID card design work.
 - Provide a simple, easy-to-use interface.
-
-
-## Build log
-- [ ] Studio and live card
-- [ ] Guided steps and photo editor
-- [ ] 3D card, lanyard and printer finale
-- [ ] Export, saved cards and batch mode
-
 ## Requirements
 - **Software:** HTML, CSS, JavaScript, Visual Studio Code, a modern web browser
 - **Hardware:** Computer or laptop, at least 4 GB RAM, keyboard and mouse
