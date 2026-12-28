@@ -32,14 +32,9 @@ An ID card is often the first thing a college gives you, yet making one by hand 
 | Leave the name empty | A clear message asks for it | ☐ |
 | Upload a non-image file | The file is refused with a reason | ☐ |
 | Type a very long name | It stays inside the card | ☐ |
-| Refresh the page | Saved cards are still there | ☐ |
-| Download the card | The image matches the preview | ☐ |
-| Open on a phone | No sideways scrolling | ☐ |
 
 ## Troubleshooting
-- **Fonts or download not working:** Check your internet connection.
 - **Photo won't upload:** Use a JPG or PNG under 2 MB.
-- **Colours missing in print:** Turn on "Background graphics" in print settings.
 
 ## What's next
 - QR scan that shows whether a card is valid or expired
@@ -53,5 +48,5 @@ Photos stay on your device. Saved cards live in this browser, so delete them on 
 ---
 
 ## Made by
-**Syed Shaguftah Mahnoor** and **Bernice Alia Rodrigues**  
+ **Bernice Alia Rodrigues** and **Syed Shaguftah Mahnoor** 
 *We built IDentia so every student can see their name, face, and story come together in one card they are proud to carry.*
